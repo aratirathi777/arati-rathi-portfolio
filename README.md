@@ -18,3 +18,6 @@ Senior Java Full Stack Developer portfolio: Spring Boot, Angular, REST APIs, AWS
 Dubai, UAE | Remote | Immediate Joiner
 LinkedIn: https://www.linkedin.com/in/aratirathi
 GitHub: https://github.com/aratirathi777
+
+## Contributors
+- **Arati Rathi** ([@aratirathi777](https://github.com/aratirathi777)) — portfolio content, design direction and review.
